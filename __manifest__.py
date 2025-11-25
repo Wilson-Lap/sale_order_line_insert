@@ -8,10 +8,11 @@
     """,
     'author': 'Lapinski Sebastian',
     'depends': [
-        'sale_management',
+        'sale_management','product'
     ],
     'data': [
         "views/sale_order.xml",
+        #"views/product_template.xml",
         "wizard/insert_line_wizard_view.xml",
         "security/ir.model.access.csv",
     ],
